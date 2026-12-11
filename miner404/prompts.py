@@ -118,26 +118,15 @@ Current module:
 {source}"""
 
 PLAYBOOK = (
-    '\n\nAfter pose and proportions (points 1 and 2 above), the differences from the photo that cost the '
-    'most, measured on recorded judge decisions. Use them to choose what to fix now:\n'
-    '- First: something replaced by a different thing: a part of another shape (round for oval, a '
-    'straight bar for a ring, flat for domed), a plain face where the photo has a pattern or engraving, a '
-    'different motif or item. Rebuild it as the photo has it.\n'
-    '- Next: anything of the object that the photo shows and the model lacks: a whole part or a small '
-    'detail. A missing detail costs as much as a missing part.\n'
-    '- Next: anything simplified: a pattern, print, grain or relief reduced to a flat color; a part '
-    "thinner, shorter or smaller than in the photo. Give it the photo's detail and its photo size, not "
-    'more.\n'
-    "- Last: a part whose hue or lightness is not the photo's. Correct that part's color only, with no "
-    'more shine or metal than the photo shows.\n'
-    'What models most often leave out, from the same decisions. Look for each kind in the photo and build '
-    'every one it shows, where the photo has it:\n'
-    "- lettering, logos, labels and brand marks, with the photo's own characters and shapes;\n"
-    '- small fittings: rivets, buttons, clasps, clips, seams, cords, bows, spouts;\n'
-    '- surface relief and texture: embossing, carving, embroidery, stitching, a brushed or woven finish, '
-    'spots and wear;\n'
-    '- where a part sits: left or right, front or back, inside or outside, and what it is next to.\n'
-    'Add no part, mark or lettering that the photo does not show.')
+    "\n\nHow this judge scores, measured on renders like these. Use it to choose what to fix now:\n"
+    "- Biggest gain: put each key part where the photo has it and at the photo's angle. A part shifted by 3% of the "
+    "object's size or tilted 10 degrees is already a clear loss, so move and turn parts boldly until they line up with "
+    "the photo.\n"
+    "- Next: give a key part its photo size when it is plainly off. 15% is visible, and too big is worse than too small.\n"
+    "- Losses to avoid: a part the photo does not show (worse than leaving one out), deleting a part the photo has, a "
+    "simplified pattern or print, a shifted hue, a washed-out color, a changed lightness, more shine or metal than the "
+    "photo.\n"
+    "- No effect: parts under about 2% of the object's size.")
 
 REWRITE_FOCUS = {
     "": "",
